@@ -1,0 +1,30 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+venv/
+.mcpServerEnv
+
+# Logs
+*.log
+
+# macOS specific
+.DS_Store
+
+# Uvicorn reload temp files
+*.py~ 
+
+# FAISS indexes or large data files
+*.index
+*.npy
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Ignore local PDFs (if any)
+*.pdf
